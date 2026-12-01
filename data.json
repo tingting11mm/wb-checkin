@@ -333,6 +333,13 @@
    "ok": true,
    "claimed": true,
    "checked_in": true
+  },
+  {
+   "at": "2026-12-01 14:22",
+   "src": "full",
+   "ok": true,
+   "claimed": false,
+   "checked_in": true
   }
  ]
 }
