@@ -620,6 +620,13 @@
    "ok": true,
    "claimed": true,
    "checked_in": true
+  },
+  {
+   "at": "2026-12-23 05:13",
+   "src": "full",
+   "ok": true,
+   "claimed": false,
+   "checked_in": true
   }
  ]
 }
