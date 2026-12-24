@@ -1,13 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-08 15:25",
-   "src": "redraw",
-   "ok": true,
-   "claimed": false,
-   "checked_in": true
-  },
-  {
    "at": "2026-11-09 03:59",
    "src": "full",
    "ok": true,
@@ -625,6 +618,13 @@
   },
   {
    "at": "2026-12-24 05:00",
+   "src": "full",
+   "ok": true,
+   "claimed": false,
+   "checked_in": true
+  },
+  {
+   "at": "2026-12-25 04:53",
    "src": "full",
    "ok": true,
    "claimed": false,
