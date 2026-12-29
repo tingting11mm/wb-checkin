@@ -1,13 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-12 06:26",
-   "src": "full",
-   "ok": true,
-   "claimed": false,
-   "checked_in": true
-  },
-  {
    "at": "2026-11-13 05:55",
    "src": "full",
    "ok": true,
@@ -628,6 +621,13 @@
    "src": "full",
    "ok": true,
    "claimed": false,
+   "checked_in": true
+  },
+  {
+   "at": "2026-12-29 08:18",
+   "src": "full",
+   "ok": true,
+   "claimed": true,
    "checked_in": true
   }
  ]
